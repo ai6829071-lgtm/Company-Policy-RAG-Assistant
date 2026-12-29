@@ -1,4 +1,4 @@
-# Route Academy | Simple RAG with OpenAI GPT-4o mini
+# Simple RAG with OpenAI GPT-4o mini
 
 A beginner-friendly PDF question-answering project using LangChain, local
 Hugging Face embeddings, FAISS and the OpenAI API. It uses one
