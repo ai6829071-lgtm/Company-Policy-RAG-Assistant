@@ -1,0 +1,11 @@
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-openai
+sentence-transformers
+faiss-cpu
+pypdf
+python-dotenv
+
+streamlit>=1.29
